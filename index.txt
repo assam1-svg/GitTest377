@@ -1,1 +1,2 @@
 This site is created for Git practice.
+This will help me index information on my website.
